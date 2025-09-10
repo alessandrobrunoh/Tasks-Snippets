@@ -1,0 +1,8 @@
+id = "tasks-snippets"
+name = "Tasks Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Alessandro Bruno <alessandro.brunoh@gmail.com>"]
+description = "My Basic Snippets for fast Tasks, to execute fast commands on cli for some frameworks."
+repository = "https://github.com/alessandrobrunoh/Tasks-Snippets"
+snippets = "./snippets/jsonc.json"
